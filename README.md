@@ -61,7 +61,7 @@
 
 ## 📫 Connect with Me
 - 💼 LinkedIn: https://www.linkedin.com/in/aditigoyal1708  
-- 📧 Email: goyaladiti1708@gmail.com  
+- 📧 Email: goyaladiti1788@gmail.com  
 
 ---
 
